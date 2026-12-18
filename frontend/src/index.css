@@ -1,0 +1,27 @@
+* { box-sizing: border-box }
+body { margin: 0; font: 14px system-ui, sans-serif; background: #f4f6f8; color: #1f2937 }
+.layout { display: flex; min-height: 100vh }
+aside { width: 210px; background: #13343b; padding: 20px 12px; display: flex; flex-direction: column; gap: 4px }
+aside h1 { color: #fff; font-size: 20px; margin: 0 8px 20px }
+aside a { color: #b8ccd0; text-decoration: none; padding: 9px 10px; border-radius: 6px }
+aside a.active, aside a:hover { background: #20505a; color: #fff }
+aside button { margin-top: auto }
+main { flex: 1; padding: 24px; min-width: 0; overflow-x: auto }
+h2 { margin-top: 0 }
+input, select { padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff }
+button { padding: 8px 12px; border: 0; border-radius: 6px; background: #0f766e; color: #fff; cursor: pointer }
+button.ghost { background: #e5e7eb; color: #1f2937 }
+button.danger { background: #b91c1c }
+form.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; background: #fff; padding: 14px; border-radius: 10px; margin-bottom: 16px }
+form.bar label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #6b7280 }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eef0f2 }
+th { font-size: 12px; color: #6b7280; text-transform: capitalize }
+td .actions { display: flex; gap: 6px }
+.error { background: #fee2e2; color: #991b1b; padding: 10px; border-radius: 6px; margin-bottom: 12px }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px }
+.card { background: #fff; padding: 18px; border-radius: 10px }
+.card b { display: block; font-size: 26px; margin-top: 6px }
+.login { max-width: 340px; margin: 18vh auto; background: #fff; padding: 28px; border-radius: 12px; display: flex; flex-direction: column; gap: 12px }
+.login h2 { margin: 0 }
+@media (max-width: 700px) { .layout { flex-direction: column } aside { width: auto; flex-direction: row; flex-wrap: wrap; padding: 10px } aside h1 { display: none } aside button { margin-top: 0 } main { padding: 14px } }
