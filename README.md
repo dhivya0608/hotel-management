@@ -38,7 +38,6 @@ docker compose run --rm --build etl     # build/refresh the warehouse
 - App: http://localhost:5173
 - API docs: http://localhost:8000/docs
 - Admin: `admin@hotel.dev` / `admin12345`
-- Staff: `staff@hotel.dev` / `staff12345`
 
 ## Run without Docker
 Needs Python 3.11+, Node 20+ and a Postgres database `hotel`.
